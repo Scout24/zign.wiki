@@ -1,0 +1,1 @@
+Welcome to the zign wiki! You can login on our [new portal](https://hackerone.com/)!
